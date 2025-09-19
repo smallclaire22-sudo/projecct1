@@ -1,0 +1,2 @@
+# projecct1
+startproject
